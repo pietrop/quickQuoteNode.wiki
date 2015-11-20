@@ -5,11 +5,15 @@ An overview of main components
 
 ![quickQuoteNode Overview](img/quickQuoteNode.png)
 
+In order to avoid repeating documentation, more details on implementation and workings of individual packages and components can be found in [this InteractiveVideoComponents repo](https://github.com/pietrop/InteractiveVideoComponents) and its [wiki](https://github.com/pietrop/InteractiveVideoComponents/wiki).
+
+![](img/quickQuoteNode.png)
+
 
 ## User autentication 
 Using [passportjs](http://passportjs.org),  [twitter strategy](https://github.com/jaredhanson/passport-twitter)
 
-TODO:
+
 - [ ] figure out how it works
 - [ ] implement it 
 
@@ -18,7 +22,6 @@ Leaning torwards using the user's dropbox account, rather then storing on amazon
 
 [passport dropbox strategy](https://github.com/jaredhanson/passport-dropbox)
 
-TODO:
 - [ ] decide which one
 - [ ] implement it 
 
@@ -26,8 +29,6 @@ TODO:
 ## Speech to Text API
 
 using [spoken data](https://spokendata.com/dashboard/)
-
-TODO:
 
 - [ ] make sdk for node([using ruby one](https://gist.github.com/pietrop/65b4c75ff349f4c3aea1))
 
