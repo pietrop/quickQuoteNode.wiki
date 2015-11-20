@@ -1,13 +1,12 @@
 # overview
 
+In order to avoid repeating documentation, more details on implementation and workings of individual packages and components can be found in [this InteractiveVideoComponents repo](https://github.com/pietrop/InteractiveVideoComponents) and its [wiki](https://github.com/pietrop/InteractiveVideoComponents/wiki).     
 
-An overview of main components
+This is an overview of the system
 
 ![quickQuoteNode Overview](img/quickQuoteNode.png)
 
-In order to avoid repeating documentation, more details on implementation and workings of individual packages and components can be found in [this InteractiveVideoComponents repo](https://github.com/pietrop/InteractiveVideoComponents) and its [wiki](https://github.com/pietrop/InteractiveVideoComponents/wiki).
-
-![](img/quickQuoteNode.png)
+And what follow is an overview of the state of development of the main components
 
 
 ## User autentication 
