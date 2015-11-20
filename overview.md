@@ -1,8 +1,10 @@
 # overview
 
+
+An overview of main components
+
 ![quickQuoteNode Overview](img/quickQuoteNode.png)
 
-an overview of main components
 
 ## User autentication 
 Using [passportjs](http://passportjs.org),  [twitter strategy](https://github.com/jaredhanson/passport-twitter)
@@ -31,36 +33,53 @@ TODO:
 
 ## Srt to hypertranscript json
 
-
+- [x] srt->json module
+- [ ] srt->json module needs automated testing
+ 
 ## save hypertranscript to db
 
+- [ ] setting up mongo db
+- [ ] setting up node module to interact with db
 
 ---
 
 ## Render Hypertranscript
 
+- [x] client facing hypertranscript json to html
+- [ ] needs to be packed into a module/component
 
 
 ## Select quote
 
+- [x] select 
+- [ ] needs to be packed into a module/component
+
 
 ## edit selection
 
-
+- [x] edit selection
 
 ## validation of selection
 
+- [x] Validate selection for duration (twitter video specs 30 sec or 2 min)
+- [x] Validate for number of characters (twitter status specs 140)
+- [ ] refactor
+ 
 ---
 
 
 ## Export to twitter
 
+- [ ] refactor
+
 
 ### trim video
 cut / trim video + transcode to twitter video specification
 
+- [x] module to trim video to twitter video specs  
 
 ### twitter Video API post video + text
 
-return url of tweet(?
-)
+- [x] module to export video to twitter - Dan 
+- [ ] integrate with user twitter autentication (to tweet on behalf of user, passportjs)
+- [ ] return url of tweet(?) after posting video and show to user
